@@ -1,8 +1,6 @@
-# Student-depression-classification
-Predicting depression levels in university students from survey data, comparing Logistic Regression, KNN and a Neural Network (Python, scikit-learn, TensorFlow).
-# Student Depression Classification
 
-Predicting six levels of depression in university students from survey data (1,977 responses), comparing Logistic Regression, KNN and a Neural Network.
+# Student Depression Classification
+Predicting six levels of depression in university students from survey data (1,977 responses), comparing Logistic Regression, KNN and a Neural Network (Python, scikit-learn, TensorFlow).
 
 ## Results
 
